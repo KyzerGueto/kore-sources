@@ -1,0 +1,47 @@
+/* Base compartilhada dos plugins RyanNXZ9 (dock, painel, botoes). */
+.kpp-dock{position:fixed;left:14px;bottom:52px;z-index:2147482401;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.kpp-dock-btn{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 11px;border-radius:8px;border:1px solid rgba(150,170,210,.22);background:rgba(14,17,24,.92);color:#dfe6f2;font:600 11.5px/1 ui-sans-serif,system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.35);backdrop-filter:blur(8px)}
+.kpp-dock-btn:hover{border-color:rgba(78,161,255,.55);color:#8fc2ff}
+.kpp-backdrop{position:fixed;inset:0;z-index:2147482950;background:rgba(4,6,11,.6);backdrop-filter:blur(8px);display:grid;place-items:center;padding:20px}
+.kpp-panel{width:min(980px,96vw);height:min(86vh,860px);display:flex;flex-direction:column;border:1px solid #232a39;border-radius:16px;background:linear-gradient(180deg,#11141c,#0b0e14);color:#e7ebf3;box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:hidden;font:13px/1.45 ui-sans-serif,system-ui,sans-serif}
+.kpp-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid #1e2431}
+.kpp-title{font-size:15px;font-weight:700;letter-spacing:-.2px}
+.kpp-sub{font-size:11.5px;color:#8b94a7;margin-top:2px}
+.kpp-close{width:28px;height:28px;border:0;border-radius:8px;background:transparent;color:#8b94a7;font-size:20px;line-height:1;cursor:pointer}
+.kpp-close:hover{background:rgba(255,255,255,.08);color:#e7ebf3}
+.kpp-input,.kpp-select{height:32px;padding:0 10px;border-radius:8px;border:1px solid #262d3c;background:rgba(0,0,0,.32);color:#e7ebf3;font:12px/1 ui-sans-serif,system-ui,sans-serif;min-width:0}
+.kpp-input:focus,.kpp-select:focus{outline:none;border-color:#4ea1ff}
+.kpp-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:30px;padding:0 12px;border-radius:8px;border:1px solid #262d3c;background:#161a24;color:#dfe6f2;font:600 12px/1 ui-sans-serif,system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.kpp-btn:hover{border-color:rgba(78,161,255,.55);color:#8fc2ff}
+.kpp-btn-primary{background:#4ea1ff;border-color:transparent;color:#08111f}
+.kpp-btn-primary:hover{background:#6cb1ff;color:#08111f}
+.kpp-btn-ghost{background:transparent;border-color:transparent;color:#8b94a7}
+.kpp-btn-ghost:hover{color:#e7ebf3}
+.kpp-body{flex:1;overflow:auto;padding:14px 18px}
+.kpp-foot{padding:10px 18px;border-top:1px solid #1e2431;font-size:11px;color:#77808f}
+
+/* Kore plugin: kore-sources. Grid de fontes. */
+.ksrc-toolbar{display:flex;gap:8px;align-items:center;padding:12px 18px 8px}
+.ksrc-toolbar .kpp-input{flex:1;min-width:220px}
+.ksrc-cat{width:220px}
+.ksrc-pills{display:flex;gap:6px;flex-wrap:wrap;padding:0 18px 10px;border-bottom:1px solid #1e2431}
+.ksrc-pill{border:1px solid #262d3c;background:transparent;color:#8b94a7;border-radius:999px;padding:4px 11px;font:600 11px/1 ui-sans-serif,system-ui,sans-serif;cursor:pointer}
+.ksrc-pill[aria-pressed="true"]{border-color:#4ea1ff;background:rgba(78,161,255,.16);color:#8fc2ff}
+.ksrc-body{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px;align-content:start}
+.ksrc-card{display:flex;flex-direction:column;gap:7px;padding:11px 12px;border:1px solid #1d2431;border-radius:10px;background:rgba(255,255,255,.015)}
+.ksrc-card:hover{border-color:rgba(78,161,255,.45)}
+.ksrc-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ksrc-name{font-size:12.5px;font-weight:650;color:#e7ebf3;word-break:break-word}
+.ksrc-badge{font-size:9.5px;text-transform:uppercase;letter-spacing:.4px;padding:2px 7px;border-radius:999px;border:1px solid #2a3346;color:#9fb0c9;white-space:nowrap}
+.ksrc-badge-repo{color:#8fc2ff;border-color:rgba(78,161,255,.45)}
+.ksrc-badge-skill{color:#c9a6ff;border-color:rgba(180,140,255,.45)}
+.ksrc-badge-mcp{color:#6bd39a;border-color:rgba(90,210,150,.45)}
+.ksrc-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font:10.5px/1.2 ui-monospace,Consolas,monospace;color:#77808f}
+.ksrc-cat{color:#8fc2ff}
+.ksrc-repo{word-break:break-all}
+.ksrc-desc{margin:0;font-size:11.5px;line-height:1.45;color:#a7b1c2;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.ksrc-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.ksrc-actions .kpp-btn{height:26px;padding:0 10px;font-size:11px}
+.ksrc-empty{grid-column:1/-1;padding:26px 6px;color:#8b94a7;font-size:12.5px;text-align:center}
+.ksrc-foot{display:flex;align-items:center;justify-content:space-between;gap:10px}
+@media(max-width:720px){.ksrc-body{grid-template-columns:1fr}.ksrc-cat{width:150px}}

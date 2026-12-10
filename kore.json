@@ -1,0 +1,15 @@
+{
+  "id": "kore-sources",
+  "name": "Kore Sources Vault",
+  "version": "1.0.0",
+  "author": "RyanNXZ9",
+  "description": "Catalogo completo do Eng_source: 711 fontes (415 skills, 265 repositorios e 31 MCPs) com busca, filtro por tipo e categoria, clone, ZIP e link do GitHub.",
+  "category": "utilities",
+  "entry_js": "index.js",
+  "entry_css": "style.css",
+  "permissions": [
+    "ui.inject"
+  ],
+  "repo": "https://github.com/RyanNXZ9/kore-sources",
+  "branch": "main"
+}
